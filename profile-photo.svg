@@ -1,6 +1,6 @@
-.portrait-shell img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 28px;
-}
+<div align="center">
+  <img src="./rohit.jpg"
+       alt="Rohit Profile Photo"
+       width="150"
+       style="border-radius: 50%;">
+</div>
