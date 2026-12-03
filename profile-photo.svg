@@ -1,3 +1,6 @@
-<div class="portrait-shell">
-    <img src="rohit.jpg" alt="Rohit Kokane profile photo">
-</div>
+.portrait-shell img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 28px;
+}
